@@ -9,4 +9,4 @@ while guess != secret_number:
     print("Falsch!")
     guess = int(input("Versuch es nochmal: "))
 
-print("Super, du hast gewonnen! 🏆")
+print("Super, du hast gewonnen!")
